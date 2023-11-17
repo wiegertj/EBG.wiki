@@ -17,4 +17,6 @@ options:
 ```
 
 The tree file has to be in newick, and the MSA file in fasta format. Please provide the **absolute** paths to the files as input.
-The model file must be a model file produced by RAxML-NG (i.e. _.bestModel_).
+The model file must be a model file produced by RAxML-NG (i.e. _.bestModel_).\
+By default EBG assumes that the raxml-ng command is available. If thats not the case please provide the **absolute** path to the raxml-ng executable.
+
