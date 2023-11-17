@@ -1,3 +1,3 @@
-# Installation using conda
+## Installation using conda
 
-# Installation using pip
+## Installation using pip
