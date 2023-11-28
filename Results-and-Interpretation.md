@@ -29,6 +29,12 @@ The results in the result folder might look like:
    Entropy-based uncertainty of the predictions in the bs_over_80_support_prediction.newick tree.
 - _OUTPUT_NAME_uncertainty_bs_over_85_support_prediction.newick_\
    Entropy-based uncertainty of the predictions in the bs_over_85_support_prediction.newick tree.
+- tmp\
+   This folder contain all the temporary files EBG needs including the parsimony bootstraps.
+ 
+   ***important***: This folder can quickly become very large, if you are using large phylogenies as EBG stores all resampled MSAs and trees. 
+   If you are only interested in the prediction results, you can delete the _tmp_ folder.
+
 # Median and Lower Bounds
 The 5/10% lower bound represents indicate a belief that there is only a 5/10% probability that the true bootstrap value falls below this estimate. On the other hand, the median prediction serves as a point estimate, signifying that EBG expects 50% of the actual support values to be below it and 50% to be above it. If you seek a straightforward estimate of your bootstrap values, the median prediction provides the value you are looking for.
 # Uncertainty
