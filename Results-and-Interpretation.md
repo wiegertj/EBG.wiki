@@ -35,7 +35,7 @@ The results in the result folder might look like:
    ***important***: This folder can quickly become very large if you are using large phylogenies as EBG stores all resampled MSAs and trees. 
    If you are only interested in the prediction results, you can delete the _tmp_ folder.
 
-# Median and Lower Bounds
+# Median and Lower Bound Predictions
 The 5/10% lower bound indicates a belief that there is only a 5/10% probability that the true bootstrap value falls below this estimate. On the other hand, the median prediction serves as a point estimate, signifying that EBG expects 50% of the actual support values to be below it and 50% to be above it. If you seek a straightforward estimate of your bootstrap values, the median prediction provides the value you are looking for.
 # Uncertainty
 If you want to decide whether a prediction in _OUTPUT_NAME_uncertainty_bs_over_70_support_prediction.newick_ is trustworthy, you can have a look at the uncertainties in OUTPUT_NAME_uncertainty_bs_over_70_support_prediction.newick. They contain the Shannon entropy of the prediction probabilities and their counter-probability.
