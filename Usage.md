@@ -21,6 +21,6 @@ options:
 * Model: .bestModel (RAxML-NG model format)
 
 Please provide the **absolute** path to each input file.
-By default EBG assumes that the raxml-ng command is available. 
-If thats not the case, please provide the **absolute** path to the raxml-ng executable with ```-raxmlng PATH_TO_RAXMLNG```.
+By default, EBG assumes that the raxml-ng command is available. 
+If that is not the case, please provide the **absolute** path to the raxml-ng executable with ```-raxmlng PATH_TO_RAXMLNG```.
 
